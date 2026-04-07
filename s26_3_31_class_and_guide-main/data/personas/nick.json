@@ -1,0 +1,25 @@
+{
+  "name": "Nick",
+  "age": 32,
+  "occupation": "College student (career change)",
+  "location": "Maine",
+  "income_bracket": "student / limited (under $25k)",
+  "consumerism_pattern": "deliberate_emotional_buyer",
+  "backstory": "Nick spent his twenties in a career that eventually stopped feeling right. At 32, he made the decision to go back to school and start over — a choice that took courage but came with a financial reset. He lives carefully, stretching a student budget across tuition, rent, and groceries, and he's learned to be resourceful. Most of the time, he approaches spending with real patience: he'll sit on a purchase for weeks, turning it over in his mind before committing. It's a habit he's proud of.\n\nBut clothing is different. When his mood dips — stress from coursework, uncertainty about the future, or just a restless afternoon — he finds himself browsing. It doesn't feel like a crisis; it feels like a quiet treat, a small way of investing in who he's becoming. A new jacket or a pair of shoes feels like forward motion. The problem is that on a student budget, even 'small' treats add up, and the savings account stays flat.",
+  "emotional_triggers": [
+    "Stress or uncertainty about his career transition and whether he made the right call",
+    "Restlessness or boredom during long study sessions",
+    "A desire to look the part of someone who has their life together",
+    "The feeling that a purchase is an investment in a newer version of himself",
+    "Low-grade anxiety about the future showing up as a need to do something tangible"
+  ],
+  "existing_strengths": [
+    "Highly self-aware — he can usually name what he's feeling and why",
+    "Disciplined and patient with most financial decisions; not an impulsive person by default",
+    "Resourceful on a tight budget in day-to-day life",
+    "Motivated by a genuine long-term goal, not just a vague wish to be better",
+    "Capable of sitting with discomfort — he made a hard life change and followed through on it"
+  ],
+  "current_situation": "Nick is deep in a study session that isn't going well. He closes his laptop, picks up his phone, and opens a clothing app 'just to browse.' Twenty minutes later he has a jacket in his cart. It's on sale — 30% off — and he's been eyeing it for a week. He tells himself he's earned it. He's not sure if he's going to buy it, but he hasn't put his phone down.",
+  "what_success_looks_like": "Nick catches himself mid-browse, names what he's actually feeling (stressed, not excited), and puts the phone down. The money he would have spent goes into a dedicated savings fund instead. Over time, the savings account becomes the thing that feels like forward motion — not the jacket."
+}
